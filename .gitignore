@@ -1,46 +1,31 @@
-python manage.py runserverpython manage.py runserver# Виртуальное окружение
+# Окружение и секреты
+.env
+.env.*
+!.env.example
 venv/
-env/
-ENV/
+.venv/
 
 # Python
 __pycache__/
 *.py[cod]
-*.pyc
-*.pyo
-*.pyd
-.Python
-
-# Django
-*.log
-local_settings.py
-db.sqlite3
-db.sqlite3-journal
-media/
-staticfiles/
-static_root/
-
-# Сборки
-dist/
+*.egg-info/
 build/
+dist/
 
-# Редакторы и IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# Файлы с секретами
-.env
-*.env
-
-# Файлы тестового покрытия
+# Тесты
+.pytest_cache/
 .coverage
 htmlcov/
 
-# Другие временные файлы
-*.DS_Store
+# Базы и логи
+*.sqlite3
+*.db
+*.log
 
-# Оставляем .env.example
-!.env.example
+# Внутренние документы
+taskmentor/Итоговый проект/
+
+# Редакторы
+.idea/
+.vscode/
+.DS_Store
